@@ -1,31 +1,15 @@
-<svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="agentic systems">
-<line x1="14" y1="18" x2="36" y2="12" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="18" x2="36" y2="26" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="18" x2="36" y2="40" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="18" x2="36" y2="54" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="36" x2="36" y2="12" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="36" x2="36" y2="26" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="36" x2="36" y2="40" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="36" x2="36" y2="54" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="54" x2="36" y2="12" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="54" x2="36" y2="26" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="54" x2="36" y2="40" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="14" y1="54" x2="36" y2="54" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="12" x2="58" y2="22" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="12" x2="58" y2="44" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="26" x2="58" y2="22" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="26" x2="58" y2="44" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="40" x2="58" y2="22" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="40" x2="58" y2="44" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="54" x2="58" y2="22" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<line x1="36" y1="54" x2="58" y2="44" stroke="#34D399" stroke-opacity="0.35" stroke-width="0.9"/>
-<circle cx="14" cy="18" r="3.4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
-<circle cx="14" cy="36" r="3.4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
-<circle cx="14" cy="54" r="3.4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
-<circle cx="36" cy="12" r="3.4" fill="#0B1120" stroke="#34D399" stroke-width="1.6"/>
-<circle cx="36" cy="26" r="3.4" fill="#0B1120" stroke="#34D399" stroke-width="1.6"/>
-<circle cx="36" cy="40" r="3.4" fill="#0B1120" stroke="#34D399" stroke-width="1.6"/>
-<circle cx="36" cy="54" r="3.4" fill="#0B1120" stroke="#34D399" stroke-width="1.6"/>
-<circle cx="58" cy="22" r="3.4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
-<circle cx="58" cy="44" r="3.4" fill="#0B1120" stroke="#22D3EE" stroke-width="1.6"/>
+<svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Agentic systems">
+<path d="M36 36L36 8" stroke="#F3F1EA" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M36 36L12 26" stroke="#F3F1EA" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M36 36L60 26" stroke="#F3F1EA" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M36 36L20 58" stroke="#F3F1EA" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M36 36L52 58" stroke="#F3F1EA" stroke-opacity="0.22" stroke-width="1"/>
+<path d="M12 26 36 8 60 26M20 58 60 26M12 26 20 58M52 58 60 26" fill="none" stroke="#A98CFF" stroke-opacity="0.30" stroke-width="1"/>
+<circle cx="36" cy="8" r="3.4" fill="#07070A" stroke="#FF6B35" stroke-width="1.4"/>
+<circle cx="12" cy="26" r="3.4" fill="#07070A" stroke="#5FD8D4" stroke-width="1.4"/>
+<circle cx="60" cy="26" r="3.4" fill="#07070A" stroke="#A98CFF" stroke-width="1.4"/>
+<circle cx="20" cy="58" r="3.4" fill="#07070A" stroke="#5FD8D4" stroke-width="1.4"/>
+<circle cx="52" cy="58" r="3.4" fill="#07070A" stroke="#FF6B35" stroke-width="1.4"/>
+<circle cx="36" cy="36" r="4.4" fill="#07070A" stroke="#A98CFF" stroke-width="1.6"/>
+<circle cx="36" cy="36" r="1.8" fill="#A98CFF"/>
 </svg>

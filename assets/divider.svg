@@ -1,9 +1,7 @@
 <svg width="1000" height="16" viewBox="0 0 1000 16" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="divider">
-<defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="0.35" stop-color="#22D3EE"/><stop offset="0.65" stop-color="#A78BFA"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-</linearGradient></defs>
-<rect x="60" y="7.2" width="880" height="1.3" fill="url(#dg)"/>
-<rect x="496" y="2" width="8" height="8" transform="rotate(45 500 6)" fill="#22D3EE" fill-opacity="0.9"/>
-<circle cx="60" cy="7.8" r="1.6" fill="#22D3EE" fill-opacity="0.5"/>
-<circle cx="940" cy="7.8" r="1.6" fill="#A78BFA" fill-opacity="0.5"/>
+<rect x="80" y="7.25" width="410" height="1.5" fill="#86847C" fill-opacity="0.55"/>
+<rect x="510" y="7.25" width="410" height="1.5" fill="#86847C" fill-opacity="0.55"/>
+<rect x="496" y="3" width="8" height="8" transform="rotate(45 500 7)" fill="#FF6B35"/>
+<circle cx="80" cy="8" r="1.8" fill="#FF6B35" fill-opacity="0.7"/>
+<circle cx="920" cy="8" r="1.8" fill="#5FD8D4" fill-opacity="0.6"/>
 </svg>

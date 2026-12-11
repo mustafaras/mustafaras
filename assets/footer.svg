@@ -1,14 +1,21 @@
-<svg width="1000" height="150" viewBox="0 0 1000 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="footer">
+<svg width="1000" height="210" viewBox="0 0 1000 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contact">
 <defs>
 <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#0E1A2B"/><stop offset="1" stop-color="#050810"/>
+  <stop offset="0" stop-color="#15151E"/><stop offset="1" stop-color="#07070A"/>
 </linearGradient>
-<linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="0.5" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+<linearGradient id="frule" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#FF6B35"/><stop offset="0.55" stop-color="#FF6B35" stop-opacity="0.25"/><stop offset="1" stop-color="#5FD8D4" stop-opacity="0"/>
 </linearGradient>
 </defs>
-<path d="M0,42 C 220,8 480,66 720,34 C 850,18 940,30 1000,24 L1000,150 L0,150 Z" fill="url(#fbg)"/>
-<path d="M0,42 C 220,8 480,66 720,34 C 850,18 940,30 1000,24" fill="none" stroke="url(#fline)" stroke-width="1.4"/>
-<text x="500" y="92" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#E2E8F0">Let&#8217;s build cities that learn.</text>
-<text x="500" y="122" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11.5" letter-spacing="1.5" fill="#64748B">Ankara · mustafarasit@gmail.com · ORCID 0009-0001-4809-3950</text>
+<rect width="1000" height="210" fill="url(#fbg)"/>
+<path d="M0 1H1000" stroke="url(#frule)" stroke-width="1.6"/>
+<rect x="912" y="44" width="38" height="38" rx="11" fill="#FF6B35"/>
+<text x="931" y="71" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="24" fill="#07070A">m</text>
+<text x="64" y="46" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2.6" fill="#86847C">06 - CONTACT</text>
+<text x="64" y="104" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="38" fill="#F3F1EA">Send a problem, not a pitch.</text>
+<text x="64" y="136" font-family="-apple-system, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B6B3AA">Collaborations on urban form, spatial data infrastructure and agentic research tooling -</text>
+<text x="64" y="154" font-family="-apple-system, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif" font-size="12.5" fill="#B6B3AA">academic or applied. The fastest route is e-mail.</text>
+<path d="M64 176H936" stroke="#FFFFFF" stroke-opacity="0.12"/>
+<text x="64" y="196" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#86847C">MUSTAFARASIT@GMAIL.COM · RSAHIN@METU.EDU.TR · ORCID 0009-0001-4809-3950</text>
+<text x="936" y="196" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#86847C">ANKARA · 39.89&#176; N</text>
 </svg>
