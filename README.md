@@ -4,8 +4,9 @@
   surface #101017, ink #F3F1EA, ember #FF6B35, cyan #5FD8D4, violet #A98CFF.
   Serif display, mono data, indexed sections, hairline rules, plate captions.
 
-  Every graphic here is generated deterministically:
-      python3 scripts/generate_assets.py  →  assets/*.svg
+  Every graphic here is generated, not drawn by hand:
+      python3 scripts/generate_assets.py    →  assets/*.svg   (static plates)
+      python3 scripts/build_telemetry.py    →  assets/telemetry.svg  (live data)
 -->
 
 <div align="center">
@@ -57,6 +58,8 @@
 </tr>
 </table>
 
+<p align="center"><sub><code>FIG. 02</code> — RESEARCH PROGRAMME, THREE AXES</sub></p>
+
 <img width="100%" src="assets/divider.svg" alt="" />
 
 <h2 align="center"><code>02</code> — SELECTED WORK</h2>
@@ -90,6 +93,8 @@
 </tr>
 </table>
 
+<p align="center"><sub><code>FIG. 03</code> — SIX SELECTED REPOSITORIES</sub></p>
+
 <p align="center"><sub><strong>Also in the lab</strong> — <a href="https://github.com/mustafaras/periodic-intelligence-lab">Periodic Intelligence Lab</a> · <a href="https://github.com/mustafaras/cytoatlas-pro-3d">CytoAtlas Pro 3D</a> · <a href="https://github.com/mustafaras/solar">Solar Observatory</a> · <a href="https://github.com/mustafaras/Synapse_IDE_PSYCHIATRY">Synapse IDE — Psychiatry</a> · <a href="https://github.com/mustafaras/MEDIGENIUSAI">Medigenius AI</a> · <a href="https://github.com/mustafaras/echoforge_whisper">EchoForge</a> · <a href="https://github.com/mustafaras/Neuro-Clarity_Psychiatric_Psychologic_moodtracking">Neuro-Clarity</a> · <a href="https://github.com/mustafaras/AURA-Local-Voice-Agent-Premium-Pack">AURA</a> · <a href="https://github.com/mustafaras/s">ŞEYMA · ÆON</a></sub></p>
 
 <img width="100%" src="assets/divider.svg" alt="" />
@@ -98,14 +103,18 @@
 
 <h3 align="center">Written, reviewed, <em>deposited</em>.</h3>
 
-- <code>2025</code> — **Urban complexity: Izmir's adaptive capacity through sub-fractal difference analysis.** *Environment and Planning B: Urban Analytics and City Science* · [doi:10.1177/23998083251379282](https://doi.org/10.1177/23998083251379282)
-- <code>2025</code> — **Advanced Quantification of Urban Complexity and Adaptive Capacity: Sub-Fractal Analysis and Spatial Statistics in Izmir.** *AESOP 2025, Istanbul* · presentation
-- <code>2025</code> — **Exploring Regionalization and Centralization in Izmir: A Dual-Phase Analysis of Urban Morphology Using Sub-Fractal and Space Syntax Methods.** *AESOP 2025, Istanbul* · poster
-- <code>2025</code> — **How Can Urban Planners in Türkiye Foster Stronger Connections with the Agricultural/Food Sector While Transitioning from Closed Plans to Open Plans?** *Journal of Planning* · [doi:10.14744/planlama.2024.52386](https://doi.org/10.14744/planlama.2024.52386)
-- <code>2024</code> — **Dijitalleşen Araçlarda Kentsel Karmaşıklığın Ölçülmesi ve Alt-Fraktal Analizlerin Mekansal İstatistiği.** *8 Kasım Dünya Şehircilik Günü 47. Kolokyumu* · presentation
-- <code>2024</code> — **Transition from Traditional Urban Models to Complex System Models.** *Journal of Planning* · [doi:10.14744/planlama.2024.38243](https://doi.org/10.14744/planlama.2024.38243)
-- <code>2023</code> — **Conceptualizations of Urban, Rural and Region in "Urban Age".** *Architectural Sciences and Recent Approaches and Trends in Urban and Regional Planning* · book chapter
-- <code>2023</code> — **İzmir Bölgesinin Merkezileşme Eğilimlerinin Alt-fraktal Analiz Yöntemiyle İrdelenmesi.** *23. Ulusal Bölge Bilimi ve Bölge Planlama Kongresi* · conference paper
+| <sub>YEAR</sub> | <sub>WORK</sub> | <sub>VENUE</sub> | <sub>RECORD</sub> |
+|:--:|---|---|:--:|
+| <code>2025</code> | **Urban complexity: Izmir's adaptive capacity through sub-fractal difference analysis** | *Environment and Planning B: Urban Analytics and City Science* | [doi](https://doi.org/10.1177/23998083251379282) |
+| <code>2025</code> | **Advanced Quantification of Urban Complexity and Adaptive Capacity — Sub-Fractal Analysis and Spatial Statistics in Izmir** | *AESOP 2025, Istanbul* | <sub>presentation</sub> |
+| <code>2025</code> | **Exploring Regionalization and Centralization in Izmir: A Dual-Phase Analysis of Urban Morphology Using Sub-Fractal and Space Syntax Methods** | *AESOP 2025, Istanbul* | <sub>poster</sub> |
+| <code>2025</code> | **How Can Urban Planners in Türkiye Foster Stronger Connections with the Agricultural/Food Sector While Transitioning from Closed Plans to Open Plans?** | *Journal of Planning (Planlama)* | [doi](https://doi.org/10.14744/planlama.2024.52386) |
+| <code>2024</code> | **Dijitalleşen Araçlarda Kentsel Karmaşıklığın Ölçülmesi ve Alt-Fraktal Analizlerin Mekansal İstatistiği** | *8 Kasım Dünya Şehircilik Günü 47. Kolokyumu* | <sub>presentation</sub> |
+| <code>2024</code> | **Transition from Traditional Urban Models to Complex System Models** | *Journal of Planning (Planlama)* | [doi](https://doi.org/10.14744/planlama.2024.38243) |
+| <code>2023</code> | **Conceptualizations of Urban, Rural and Region in "Urban Age"** | *Architectural Sciences and Recent Approaches and Trends in Urban and Regional Planning* | <sub>book chapter</sub> |
+| <code>2023</code> | **İzmir Bölgesinin Merkezileşme Eğilimlerinin Alt-fraktal Analiz Yöntemiyle İrdelenmesi** | *23. Ulusal Bölge Bilimi ve Bölge Planlama Kongresi* | <sub>conference paper</sub> |
+
+<p align="center"><sub><code>FIG. 04</code> — PEER-REVIEWED AND CONFERENCE RECORD</sub></p>
 
 <p align="center"><sub>The full record — <a href="https://orcid.org/0009-0001-4809-3950"><strong>ORCID 0009-0001-4809-3950</strong></a></sub></p>
 
@@ -124,34 +133,17 @@
 | **Platforms & devops** | React · Next.js · Node.js · Vite · Streamlit · Docker · GitHub Actions · Git · VS Code · Linux |
 | **Scholarship** | Academic writing · peer review (Heliyon, Land Use Policy) · conference presentations · studio & course instruction · interdisciplinary projects |
 
+<p align="center"><sub><code>FIG. 05</code> — INSTRUMENTS, GROUPED BY FUNCTION</sub></p>
+
 <img width="100%" src="assets/divider.svg" alt="" />
 
 <h2 align="center"><code>05</code> — TELEMETRY</h2>
 
 <h3 align="center">The record, <em>measured</em>.</h3>
 
-<div align="center">
+<p align="center"><a href="https://github.com/mustafaras"><img width="100%" src="assets/telemetry.svg" alt="Activity instrument — contributions, streaks, repositories, monthly volume" /></a></p>
 
-<a href="https://github.com/mustafaras">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mustafaras&theme=github_dark&bg_color=07070A&title_color=FF6B35&text_color=B6B3AA&icon_color=5FD8D4&border_color=1F1F28" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=mustafaras&hide_border=true&background=07070A&stroke=1F1F28&ring=FF6B35&fire=A98CFF&currStreakNum=F3F1EA&sideNums=B6B3AA&sideStreakLabel=FF6B35&sideLabels=86847C&dates=86847C" alt="Commit streak" />
-</a>
-
-<br/>
-
-<a href="https://github.com/mustafaras">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mustafaras&theme=github_dark&bg_color=07070A&title_color=FF6B35&text_color=B6B3AA&icon_color=5FD8D4&border_color=1F1F28" alt="Profile details" />
-</a>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mustafaras/mustafaras/output/github-contribution-grid-snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mustafaras/mustafaras/output/github-contribution-grid-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/mustafaras/mustafaras/output/github-contribution-grid-snake.svg" alt="Contribution graph, drawn as a snake" />
-</picture>
-
-</div>
+<p align="center"><sub><code>FIG. 06</code> — BUILT NIGHTLY FROM THE GITHUB GRAPHQL API · NO THIRD-PARTY CARD SERVICES</sub></p>
 
 <img width="100%" src="assets/divider.svg" alt="" />
 
